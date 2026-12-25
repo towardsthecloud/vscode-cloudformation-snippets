@@ -4,6 +4,13 @@ Changelog
 
 (unreleased)
 ------------
+- Build: record published CloudFormation specification for 5.136.0.
+  [Github Actions]
+
+
+5.136.0 (2026-12-04)
+--------------------
+- Build: update CloudFormation snippets to 5.136.0. [Github Actions]
 - Build: record published CloudFormation specification for 5.135.0.
   [Github Actions]
 

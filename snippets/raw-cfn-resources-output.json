@@ -431,6 +431,13 @@
         }
       }
     },
+    "AWS::ACMPCA::CertificateAuthority.ServiceAffiliation": {
+      "Properties": {
+        "ServiceAffiliationCode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-acmpca-certificateauthority-serviceaffiliation.html#cfn-acmpca-certificateauthority-serviceaffiliation-serviceaffiliationcode"
+        }
+      }
+    },
     "AWS::ACMPCA::CertificateAuthority.Subject": {
       "Properties": {
         "CommonName": {
@@ -13602,6 +13609,385 @@
         }
       }
     },
+    "AWS::BackupExternal::Appliance.NetworkConfiguration": {
+      "Properties": {
+        "DnsServers": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-appliance-networkconfiguration.html#cfn-backupexternal-appliance-networkconfiguration-dnsservers"
+        },
+        "DomainName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-appliance-networkconfiguration.html#cfn-backupexternal-appliance-networkconfiguration-domainname"
+        },
+        "NtpServers": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-appliance-networkconfiguration.html#cfn-backupexternal-appliance-networkconfiguration-ntpservers"
+        },
+        "SearchDomains": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-appliance-networkconfiguration.html#cfn-backupexternal-appliance-networkconfiguration-searchdomains"
+        },
+        "SubnetGateway": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-appliance-networkconfiguration.html#cfn-backupexternal-appliance-networkconfiguration-subnetgateway"
+        },
+        "SubnetMask": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-appliance-networkconfiguration.html#cfn-backupexternal-appliance-networkconfiguration-subnetmask"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.MssqlDatabaseTargetConfiguration": {
+      "Properties": {
+        "BackupStreamCount": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-mssqldatabasetargetconfiguration-backupstreamcount"
+        },
+        "FullBackupAfterDays": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-mssqldatabasetargetconfiguration-fullbackupafterdays"
+        },
+        "FullBackupAfterScheduleExpression": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-mssqldatabasetargetconfiguration-fullbackupafterscheduleexpression"
+        },
+        "IsCopyOnlyFull": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-mssqldatabasetargetconfiguration-iscopyonlyfull"
+        },
+        "LogBackupFrequencyInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-mssqldatabasetargetconfiguration-logbackupfrequencyinminutes"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.MssqlServerConfiguration": {
+      "Properties": {
+        "Endpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-mssqlserverconfiguration.html#cfn-backupexternal-resourceprovider-mssqlserverconfiguration-endpoint"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.NasFilesystemTargetConfiguration": {
+      "Properties": {
+        "AllowUnencryptedDataTransfer": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-nasfilesystemtargetconfiguration.html#cfn-backupexternal-resourceprovider-nasfilesystemtargetconfiguration-allowunencrypteddatatransfer"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.NasShareConfiguration": {
+      "Properties": {
+        "Protocol": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-nasshareconfiguration.html#cfn-backupexternal-resourceprovider-nasshareconfiguration-protocol"
+        },
+        "SharePath": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-nasshareconfiguration.html#cfn-backupexternal-resourceprovider-nasshareconfiguration-sharepath"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.OracledbClusterConfiguration": {
+      "Properties": {
+        "AlternativeEndpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbclusterconfiguration.html#cfn-backupexternal-resourceprovider-oracledbclusterconfiguration-alternativeendpoint"
+        },
+        "Endpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbclusterconfiguration.html#cfn-backupexternal-resourceprovider-oracledbclusterconfiguration-endpoint"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.OracledbDatabaseTargetConfiguration": {
+      "Properties": {
+        "BackupChannelCount": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration-backupchannelcount"
+        },
+        "BackupNodeHostName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration-backupnodehostname"
+        },
+        "FullBackupAfterDays": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration-fullbackupafterdays"
+        },
+        "FullBackupAfterScheduleExpression": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration-fullbackupafterscheduleexpression"
+        },
+        "LogBackupFrequencyInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration-logbackupfrequencyinminutes"
+        },
+        "LogRetentionOnHostInHours": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourceprovider-oracledbdatabasetargetconfiguration-logretentiononhostinhours"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.OracledbServerConfiguration": {
+      "Properties": {
+        "Endpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-oracledbserverconfiguration.html#cfn-backupexternal-resourceprovider-oracledbserverconfiguration-endpoint"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.PostBackupScript": {
+      "Properties": {
+        "ScriptParams": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-postbackupscript.html#cfn-backupexternal-resourceprovider-postbackupscript-scriptparams"
+        },
+        "ScriptPath": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-postbackupscript.html#cfn-backupexternal-resourceprovider-postbackupscript-scriptpath"
+        },
+        "TimeoutInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-postbackupscript.html#cfn-backupexternal-resourceprovider-postbackupscript-timeoutinminutes"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.PreBackupScript": {
+      "Properties": {
+        "ContinueBackupOnScriptFailure": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-prebackupscript.html#cfn-backupexternal-resourceprovider-prebackupscript-continuebackuponscriptfailure"
+        },
+        "ScriptParams": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-prebackupscript.html#cfn-backupexternal-resourceprovider-prebackupscript-scriptparams"
+        },
+        "ScriptPath": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-prebackupscript.html#cfn-backupexternal-resourceprovider-prebackupscript-scriptpath"
+        },
+        "TimeoutInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-prebackupscript.html#cfn-backupexternal-resourceprovider-prebackupscript-timeoutinminutes"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.ResourceProviderConfiguration": {
+      "Properties": {
+        "MssqlServer": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourceproviderconfiguration.html#cfn-backupexternal-resourceprovider-resourceproviderconfiguration-mssqlserver",
+          "Type": "AWS::BackupExternal::ResourceProvider.MssqlServerConfiguration"
+        },
+        "NasShare": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourceproviderconfiguration.html#cfn-backupexternal-resourceprovider-resourceproviderconfiguration-nasshare",
+          "Type": "AWS::BackupExternal::ResourceProvider.NasShareConfiguration"
+        },
+        "OracledbCluster": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourceproviderconfiguration.html#cfn-backupexternal-resourceprovider-resourceproviderconfiguration-oracledbcluster",
+          "Type": "AWS::BackupExternal::ResourceProvider.OracledbClusterConfiguration"
+        },
+        "OracledbServer": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourceproviderconfiguration.html#cfn-backupexternal-resourceprovider-resourceproviderconfiguration-oracledbserver",
+          "Type": "AWS::BackupExternal::ResourceProvider.OracledbServerConfiguration"
+        },
+        "ServerHost": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourceproviderconfiguration.html#cfn-backupexternal-resourceprovider-resourceproviderconfiguration-serverhost",
+          "Type": "AWS::BackupExternal::ResourceProvider.ServerHostConfiguration"
+        },
+        "VmwareEsxi": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourceproviderconfiguration.html#cfn-backupexternal-resourceprovider-resourceproviderconfiguration-vmwareesxi",
+          "Type": "AWS::BackupExternal::ResourceProvider.VmwareEsxiConfiguration"
+        },
+        "VmwareVcenter": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourceproviderconfiguration.html#cfn-backupexternal-resourceprovider-resourceproviderconfiguration-vmwarevcenter",
+          "Type": "AWS::BackupExternal::ResourceProvider.VmwareVcenterConfiguration"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.ResourceTargetConfigurations": {
+      "Properties": {
+        "MssqlDatabase": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourcetargetconfigurations.html#cfn-backupexternal-resourceprovider-resourcetargetconfigurations-mssqldatabase",
+          "Type": "AWS::BackupExternal::ResourceProvider.MssqlDatabaseTargetConfiguration"
+        },
+        "NasFilesystem": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourcetargetconfigurations.html#cfn-backupexternal-resourceprovider-resourcetargetconfigurations-nasfilesystem",
+          "Type": "AWS::BackupExternal::ResourceProvider.NasFilesystemTargetConfiguration"
+        },
+        "OracledbDatabase": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourcetargetconfigurations.html#cfn-backupexternal-resourceprovider-resourcetargetconfigurations-oracledbdatabase",
+          "Type": "AWS::BackupExternal::ResourceProvider.OracledbDatabaseTargetConfiguration"
+        },
+        "ServerFilesystem": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourcetargetconfigurations.html#cfn-backupexternal-resourceprovider-resourcetargetconfigurations-serverfilesystem",
+          "Type": "AWS::BackupExternal::ResourceProvider.ServerFilesystemTargetConfiguration"
+        },
+        "VmwareVm": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-resourcetargetconfigurations.html#cfn-backupexternal-resourceprovider-resourcetargetconfigurations-vmwarevm",
+          "Type": "AWS::BackupExternal::ResourceProvider.VmwareVmTargetConfiguration"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.ServerFilesystemTargetConfiguration": {
+      "Properties": {
+        "BackupConsistency": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-serverfilesystemtargetconfiguration.html#cfn-backupexternal-resourceprovider-serverfilesystemtargetconfiguration-backupconsistency"
+        },
+        "PostBackupScript": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-serverfilesystemtargetconfiguration.html#cfn-backupexternal-resourceprovider-serverfilesystemtargetconfiguration-postbackupscript",
+          "Type": "AWS::BackupExternal::ResourceProvider.PostBackupScript"
+        },
+        "PreBackupScript": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-serverfilesystemtargetconfiguration.html#cfn-backupexternal-resourceprovider-serverfilesystemtargetconfiguration-prebackupscript",
+          "Type": "AWS::BackupExternal::ResourceProvider.PreBackupScript"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.ServerHostConfiguration": {
+      "Properties": {
+        "Endpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-serverhostconfiguration.html#cfn-backupexternal-resourceprovider-serverhostconfiguration-endpoint"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.VmwareEsxiConfiguration": {
+      "Properties": {
+        "Endpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwareesxiconfiguration.html#cfn-backupexternal-resourceprovider-vmwareesxiconfiguration-endpoint"
+        },
+        "MaxConcurrentStreamsPerDatastore": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwareesxiconfiguration.html#cfn-backupexternal-resourceprovider-vmwareesxiconfiguration-maxconcurrentstreamsperdatastore"
+        },
+        "MinFreeDatastoreSpaceForBackupGB": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwareesxiconfiguration.html#cfn-backupexternal-resourceprovider-vmwareesxiconfiguration-minfreedatastorespaceforbackupgb"
+        },
+        "MinFreeDatastoreSpaceForBackupPercentage": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwareesxiconfiguration.html#cfn-backupexternal-resourceprovider-vmwareesxiconfiguration-minfreedatastorespaceforbackuppercentage"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.VmwareVcenterConfiguration": {
+      "Properties": {
+        "Endpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwarevcenterconfiguration.html#cfn-backupexternal-resourceprovider-vmwarevcenterconfiguration-endpoint"
+        },
+        "MaxConcurrentStreamsPerDatastore": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwarevcenterconfiguration.html#cfn-backupexternal-resourceprovider-vmwarevcenterconfiguration-maxconcurrentstreamsperdatastore"
+        },
+        "MaxConcurrentVmBackups": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwarevcenterconfiguration.html#cfn-backupexternal-resourceprovider-vmwarevcenterconfiguration-maxconcurrentvmbackups"
+        },
+        "MinFreeDatastoreSpaceForBackupGB": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwarevcenterconfiguration.html#cfn-backupexternal-resourceprovider-vmwarevcenterconfiguration-minfreedatastorespaceforbackupgb"
+        },
+        "MinFreeDatastoreSpaceForBackupPercentage": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwarevcenterconfiguration.html#cfn-backupexternal-resourceprovider-vmwarevcenterconfiguration-minfreedatastorespaceforbackuppercentage"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider.VmwareVmTargetConfiguration": {
+      "Properties": {
+        "BackupConsistency": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourceprovider-vmwarevmtargetconfiguration.html#cfn-backupexternal-resourceprovider-vmwarevmtargetconfiguration-backupconsistency"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.MssqlDatabaseTargetConfiguration": {
+      "Properties": {
+        "BackupStreamCount": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-backupstreamcount"
+        },
+        "FullBackupAfterDays": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-fullbackupafterdays"
+        },
+        "FullBackupAfterScheduleExpression": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-fullbackupafterscheduleexpression"
+        },
+        "IsCopyOnlyFull": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-iscopyonlyfull"
+        },
+        "LogBackupFrequencyInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-mssqldatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-mssqldatabasetargetconfiguration-logbackupfrequencyinminutes"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.NasFilesystemTargetConfiguration": {
+      "Properties": {
+        "AllowUnencryptedDataTransfer": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-nasfilesystemtargetconfiguration.html#cfn-backupexternal-resourcetarget-nasfilesystemtargetconfiguration-allowunencrypteddatatransfer"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.OracledbDatabaseTargetConfiguration": {
+      "Properties": {
+        "BackupChannelCount": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration-backupchannelcount"
+        },
+        "BackupNodeHostName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration-backupnodehostname"
+        },
+        "FullBackupAfterDays": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration-fullbackupafterdays"
+        },
+        "FullBackupAfterScheduleExpression": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration-fullbackupafterscheduleexpression"
+        },
+        "LogBackupFrequencyInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration-logbackupfrequencyinminutes"
+        },
+        "LogRetentionOnHostInHours": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration.html#cfn-backupexternal-resourcetarget-oracledbdatabasetargetconfiguration-logretentiononhostinhours"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.PostBackupScript": {
+      "Properties": {
+        "ScriptParams": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-postbackupscript.html#cfn-backupexternal-resourcetarget-postbackupscript-scriptparams"
+        },
+        "ScriptPath": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-postbackupscript.html#cfn-backupexternal-resourcetarget-postbackupscript-scriptpath"
+        },
+        "TimeoutInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-postbackupscript.html#cfn-backupexternal-resourcetarget-postbackupscript-timeoutinminutes"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.PreBackupScript": {
+      "Properties": {
+        "ContinueBackupOnScriptFailure": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-prebackupscript.html#cfn-backupexternal-resourcetarget-prebackupscript-continuebackuponscriptfailure"
+        },
+        "ScriptParams": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-prebackupscript.html#cfn-backupexternal-resourcetarget-prebackupscript-scriptparams"
+        },
+        "ScriptPath": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-prebackupscript.html#cfn-backupexternal-resourcetarget-prebackupscript-scriptpath"
+        },
+        "TimeoutInMinutes": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-prebackupscript.html#cfn-backupexternal-resourcetarget-prebackupscript-timeoutinminutes"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.ResourceTargetConfiguration": {
+      "Properties": {
+        "MssqlDatabase": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-resourcetargetconfiguration.html#cfn-backupexternal-resourcetarget-resourcetargetconfiguration-mssqldatabase",
+          "Type": "AWS::BackupExternal::ResourceTarget.MssqlDatabaseTargetConfiguration"
+        },
+        "NasFilesystem": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-resourcetargetconfiguration.html#cfn-backupexternal-resourcetarget-resourcetargetconfiguration-nasfilesystem",
+          "Type": "AWS::BackupExternal::ResourceTarget.NasFilesystemTargetConfiguration"
+        },
+        "OracledbDatabase": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-resourcetargetconfiguration.html#cfn-backupexternal-resourcetarget-resourcetargetconfiguration-oracledbdatabase",
+          "Type": "AWS::BackupExternal::ResourceTarget.OracledbDatabaseTargetConfiguration"
+        },
+        "ServerFilesystem": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-resourcetargetconfiguration.html#cfn-backupexternal-resourcetarget-resourcetargetconfiguration-serverfilesystem",
+          "Type": "AWS::BackupExternal::ResourceTarget.ServerFilesystemTargetConfiguration"
+        },
+        "VmwareVm": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-resourcetargetconfiguration.html#cfn-backupexternal-resourcetarget-resourcetargetconfiguration-vmwarevm",
+          "Type": "AWS::BackupExternal::ResourceTarget.VmwareVmTargetConfiguration"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.ServerFilesystemTargetConfiguration": {
+      "Properties": {
+        "BackupConsistency": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-serverfilesystemtargetconfiguration.html#cfn-backupexternal-resourcetarget-serverfilesystemtargetconfiguration-backupconsistency"
+        },
+        "PostBackupScript": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-serverfilesystemtargetconfiguration.html#cfn-backupexternal-resourcetarget-serverfilesystemtargetconfiguration-postbackupscript",
+          "Type": "AWS::BackupExternal::ResourceTarget.PostBackupScript"
+        },
+        "PreBackupScript": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-serverfilesystemtargetconfiguration.html#cfn-backupexternal-resourcetarget-serverfilesystemtargetconfiguration-prebackupscript",
+          "Type": "AWS::BackupExternal::ResourceTarget.PreBackupScript"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget.VmwareVmTargetConfiguration": {
+      "Properties": {
+        "BackupConsistency": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-backupexternal-resourcetarget-vmwarevmtargetconfiguration.html#cfn-backupexternal-resourcetarget-vmwarevmtargetconfiguration-backupconsistency"
+        }
+      }
+    },
     "AWS::BackupGateway::Gateway.MaintenanceStartTime": {
       "Properties": {
         "DayOfMonth": {
@@ -20889,6 +21275,10 @@
         "OauthCredentialProvider": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-credentialprovider.html#cfn-bedrockagentcore-gatewaytarget-credentialprovider-oauthcredentialprovider",
           "Type": "AWS::BedrockAgentCore::GatewayTarget.OAuthCredentialProvider"
+        },
+        "SvidCredentialProvider": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-credentialprovider.html#cfn-bedrockagentcore-gatewaytarget-credentialprovider-svidcredentialprovider",
+          "Type": "AWS::BedrockAgentCore::GatewayTarget.SvidCredentialProvider"
         }
       }
     },
@@ -21299,6 +21689,17 @@
         },
         "Timeout": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-stickinessconfiguration.html#cfn-bedrockagentcore-gatewaytarget-stickinessconfiguration-timeout"
+        }
+      }
+    },
+    "AWS::BedrockAgentCore::GatewayTarget.SvidCredentialProvider": {
+      "Properties": {
+        "Audiences": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-svidcredentialprovider.html#cfn-bedrockagentcore-gatewaytarget-svidcredentialprovider-audiences"
+        },
+        "SigningAlgorithm": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-gatewaytarget-svidcredentialprovider.html#cfn-bedrockagentcore-gatewaytarget-svidcredentialprovider-signingalgorithm"
         }
       }
     },
@@ -23835,6 +24236,39 @@
         }
       }
     },
+    "AWS::BedrockAgentCore::PolicyEngine.ApiKeyCredentialProvider": {
+      "Properties": {
+        "Arn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-policyengine-apikeycredentialprovider.html#cfn-bedrockagentcore-policyengine-apikeycredentialprovider-arn"
+        }
+      }
+    },
+    "AWS::BedrockAgentCore::PolicyEngine.PolicyInformationProviderConfiguration": {
+      "Properties": {
+        "CredentialProvider": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-policyengine-policyinformationproviderconfiguration.html#cfn-bedrockagentcore-policyengine-policyinformationproviderconfiguration-credentialprovider",
+          "Type": "AWS::BedrockAgentCore::PolicyEngine.PolicyInformationProviderCredentialProvider"
+        },
+        "Settings": {
+          "Container": "Map",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-policyengine-policyinformationproviderconfiguration.html#cfn-bedrockagentcore-policyengine-policyinformationproviderconfiguration-settings"
+        },
+        "Url": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-policyengine-policyinformationproviderconfiguration.html#cfn-bedrockagentcore-policyengine-policyinformationproviderconfiguration-url"
+        }
+      }
+    },
+    "AWS::BedrockAgentCore::PolicyEngine.PolicyInformationProviderCredentialProvider": {
+      "Properties": {
+        "ApiKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-policyengine-policyinformationprovidercredentialprovider.html#cfn-bedrockagentcore-policyengine-policyinformationprovidercredentialprovider-apikey",
+          "Type": "AWS::BedrockAgentCore::PolicyEngine.ApiKeyCredentialProvider"
+        },
+        "Iam": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-policyengine-policyinformationprovidercredentialprovider.html#cfn-bedrockagentcore-policyengine-policyinformationprovidercredentialprovider-iam"
+        }
+      }
+    },
     "AWS::BedrockAgentCore::PolicyGeneration.Resource": {
       "Properties": {
         "Arn": {
@@ -23898,6 +24332,10 @@
       "Properties": {
         "CapacityProviderArn": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-capacityproviderconfiguration.html#cfn-bedrockagentcore-runtime-capacityproviderconfiguration-capacityproviderarn"
+        },
+        "OperatingSystemConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-capacityproviderconfiguration.html#cfn-bedrockagentcore-runtime-capacityproviderconfiguration-operatingsystemconfiguration",
+          "Type": "AWS::BedrockAgentCore::Runtime.OperatingSystemConfiguration"
         }
       }
     },
@@ -23908,6 +24346,18 @@
         },
         "VolumeName": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-capacityprovidervolumeconfiguration.html#cfn-bedrockagentcore-runtime-capacityprovidervolumeconfiguration-volumename"
+        }
+      }
+    },
+    "AWS::BedrockAgentCore::Runtime.CertificateConfiguration": {
+      "Properties": {
+        "S3": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-certificateconfiguration.html#cfn-bedrockagentcore-runtime-certificateconfiguration-s3",
+          "Type": "AWS::BedrockAgentCore::Runtime.S3CertificateConfiguration"
+        },
+        "SecretsManager": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-certificateconfiguration.html#cfn-bedrockagentcore-runtime-certificateconfiguration-secretsmanager",
+          "Type": "AWS::BedrockAgentCore::Runtime.SecretsManagerCertificateConfiguration"
         }
       }
     },
@@ -23952,6 +24402,13 @@
         }
       }
     },
+    "AWS::BedrockAgentCore::Runtime.CpuConfiguration": {
+      "Properties": {
+        "Architecture": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-cpuconfiguration.html#cfn-bedrockagentcore-runtime-cpuconfiguration-architecture"
+        }
+      }
+    },
     "AWS::BedrockAgentCore::Runtime.CustomClaimValidationType": {
       "Properties": {
         "AuthorizingClaimMatchValue": {
@@ -23983,6 +24440,11 @@
         "AllowedWorkloadConfiguration": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-customjwtauthorizerconfiguration.html#cfn-bedrockagentcore-runtime-customjwtauthorizerconfiguration-allowedworkloadconfiguration",
           "Type": "AWS::BedrockAgentCore::Runtime.AllowedWorkloadConfiguration"
+        },
+        "CertificateConfigurations": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-customjwtauthorizerconfiguration.html#cfn-bedrockagentcore-runtime-customjwtauthorizerconfiguration-certificateconfigurations",
+          "Type": "AWS::BedrockAgentCore::Runtime.CertificateConfiguration"
         },
         "CustomClaims": {
           "Container": "List",
@@ -24080,6 +24542,13 @@
         }
       }
     },
+    "AWS::BedrockAgentCore::Runtime.LinuxOperatingSystemConfiguration": {
+      "Properties": {
+        "PrivilegeMode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-linuxoperatingsystemconfiguration.html#cfn-bedrockagentcore-runtime-linuxoperatingsystemconfiguration-privilegemode"
+        }
+      }
+    },
     "AWS::BedrockAgentCore::Runtime.ManagedVpcResource": {
       "Properties": {
         "EndpointIpAddressType": {
@@ -24113,6 +24582,14 @@
         "NetworkModeConfig": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-networkconfiguration.html#cfn-bedrockagentcore-runtime-networkconfiguration-networkmodeconfig",
           "Type": "AWS::BedrockAgentCore::Runtime.VpcConfig"
+        }
+      }
+    },
+    "AWS::BedrockAgentCore::Runtime.OperatingSystemConfiguration": {
+      "Properties": {
+        "Linux": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-operatingsystemconfiguration.html#cfn-bedrockagentcore-runtime-operatingsystemconfiguration-linux",
+          "Type": "AWS::BedrockAgentCore::Runtime.LinuxOperatingSystemConfiguration"
         }
       }
     },
@@ -24181,6 +24658,16 @@
         }
       }
     },
+    "AWS::BedrockAgentCore::Runtime.S3CertificateConfiguration": {
+      "Properties": {
+        "BucketOwnerAccountId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-s3certificateconfiguration.html#cfn-bedrockagentcore-runtime-s3certificateconfiguration-bucketowneraccountid"
+        },
+        "Uri": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-s3certificateconfiguration.html#cfn-bedrockagentcore-runtime-s3certificateconfiguration-uri"
+        }
+      }
+    },
     "AWS::BedrockAgentCore::Runtime.S3FilesAccessPointConfiguration": {
       "Properties": {
         "AccessPointArn": {
@@ -24201,6 +24688,13 @@
         },
         "VersionId": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-s3location.html#cfn-bedrockagentcore-runtime-s3location-versionid"
+        }
+      }
+    },
+    "AWS::BedrockAgentCore::Runtime.SecretsManagerCertificateConfiguration": {
+      "Properties": {
+        "SecretArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-bedrockagentcore-runtime-secretsmanagercertificateconfiguration.html#cfn-bedrockagentcore-runtime-secretsmanagercertificateconfiguration-secretarn"
         }
       }
     },
@@ -33022,6 +33516,33 @@
         }
       }
     },
+    "AWS::Cognito::UserPool.AcrConfiguration": {
+      "Properties": {
+        "Level1": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpool-acrconfiguration.html#cfn-cognito-userpool-acrconfiguration-level1",
+          "Type": "AWS::Cognito::UserPool.AcrLevelConfig"
+        },
+        "Level2": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpool-acrconfiguration.html#cfn-cognito-userpool-acrconfiguration-level2",
+          "Type": "AWS::Cognito::UserPool.AcrLevelConfig"
+        },
+        "Level3": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpool-acrconfiguration.html#cfn-cognito-userpool-acrconfiguration-level3",
+          "Type": "AWS::Cognito::UserPool.AcrLevelConfig"
+        },
+        "Level4": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpool-acrconfiguration.html#cfn-cognito-userpool-acrconfiguration-level4",
+          "Type": "AWS::Cognito::UserPool.AcrLevelConfig"
+        }
+      }
+    },
+    "AWS::Cognito::UserPool.AcrLevelConfig": {
+      "Properties": {
+        "AcrValue": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpool-acrlevelconfig.html#cfn-cognito-userpool-acrlevelconfig-acrvalue"
+        }
+      }
+    },
     "AWS::Cognito::UserPool.AdminCreateUserConfig": {
       "Properties": {
         "AllowAdminCreateUserOnly": {
@@ -33483,6 +34004,22 @@
         "Failover": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpooldomain-routingtype.html#cfn-cognito-userpooldomain-routingtype-failover",
           "Type": "AWS::Cognito::UserPoolDomain.FailoverType"
+        }
+      }
+    },
+    "AWS::Cognito::UserPoolIdentityProvider.AcrMapping": {
+      "Properties": {
+        "Level1": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpoolidentityprovider-acrmapping.html#cfn-cognito-userpoolidentityprovider-acrmapping-level1"
+        },
+        "Level2": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpoolidentityprovider-acrmapping.html#cfn-cognito-userpoolidentityprovider-acrmapping-level2"
+        },
+        "Level3": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpoolidentityprovider-acrmapping.html#cfn-cognito-userpoolidentityprovider-acrmapping-level3"
+        },
+        "Level4": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-cognito-userpoolidentityprovider-acrmapping.html#cfn-cognito-userpoolidentityprovider-acrmapping-level4"
         }
       }
     },
@@ -34823,6 +35360,10 @@
     },
     "AWS::Connect::EvaluationForm.EvaluationFormItemEnablementConditionOperand": {
       "Properties": {
+        "Condition": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementconditionoperand.html#cfn-connect-evaluationform-evaluationformitemenablementconditionoperand-condition",
+          "Type": "AWS::Connect::EvaluationForm.EvaluationFormItemEnablementCondition"
+        },
         "Expression": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementconditionoperand.html#cfn-connect-evaluationform-evaluationformitemenablementconditionoperand-expression",
           "Type": "AWS::Connect::EvaluationForm.EvaluationFormItemEnablementExpression"
@@ -34861,8 +35402,23 @@
     },
     "AWS::Connect::EvaluationForm.EvaluationFormItemEnablementSource": {
       "Properties": {
+        "AiMetricsField": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsource.html#cfn-connect-evaluationform-evaluationformitemenablementsource-aimetricsfield"
+        },
+        "ContactAttributeKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsource.html#cfn-connect-evaluationform-evaluationformitemenablementsource-contactattributekey"
+        },
+        "ContactField": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsource.html#cfn-connect-evaluationform-evaluationformitemenablementsource-contactfield"
+        },
+        "EvaluationMetadataField": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsource.html#cfn-connect-evaluationform-evaluationformitemenablementsource-evaluationmetadatafield"
+        },
         "RefId": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsource.html#cfn-connect-evaluationform-evaluationformitemenablementsource-refid"
+        },
+        "SegmentAttributeKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsource.html#cfn-connect-evaluationform-evaluationformitemenablementsource-segmentattributekey"
         },
         "Type": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsource.html#cfn-connect-evaluationform-evaluationformitemenablementsource-type"
@@ -34871,8 +35427,17 @@
     },
     "AWS::Connect::EvaluationForm.EvaluationFormItemEnablementSourceValue": {
       "Properties": {
+        "BooleanValue": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsourcevalue.html#cfn-connect-evaluationform-evaluationformitemenablementsourcevalue-booleanvalue"
+        },
+        "NumericValue": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsourcevalue.html#cfn-connect-evaluationform-evaluationformitemenablementsourcevalue-numericvalue"
+        },
         "RefId": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsourcevalue.html#cfn-connect-evaluationform-evaluationformitemenablementsourcevalue-refid"
+        },
+        "StringValue": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsourcevalue.html#cfn-connect-evaluationform-evaluationformitemenablementsourcevalue-stringvalue"
         },
         "Type": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connect-evaluationform-evaluationformitemenablementsourcevalue.html#cfn-connect-evaluationform-evaluationformitemenablementsourcevalue-type"
@@ -37173,6 +37738,19 @@
       "Properties": {
         "AgentlessConfig": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connectcampaignsv2-campaign-whatsappoutboundmode.html#cfn-connectcampaignsv2-campaign-whatsappoutboundmode-agentlessconfig"
+        }
+      }
+    },
+    "AWS::ConnectCampaignsV2::InstanceOnboarding.EncryptionConfig": {
+      "Properties": {
+        "Enabled": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connectcampaignsv2-instanceonboarding-encryptionconfig.html#cfn-connectcampaignsv2-instanceonboarding-encryptionconfig-enabled"
+        },
+        "EncryptionType": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connectcampaignsv2-instanceonboarding-encryptionconfig.html#cfn-connectcampaignsv2-instanceonboarding-encryptionconfig-encryptiontype"
+        },
+        "KeyArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-connectcampaignsv2-instanceonboarding-encryptionconfig.html#cfn-connectcampaignsv2-instanceonboarding-encryptionconfig-keyarn"
         }
       }
     },
@@ -40877,6 +41455,64 @@
         }
       }
     },
+    "AWS::DSQL::Cluster.PointInTimeSource": {
+      "Properties": {
+        "SourceClusterIdentifier": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-cluster-pointintimesource.html#cfn-dsql-cluster-pointintimesource-sourceclusteridentifier"
+        },
+        "Target": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-cluster-pointintimesource.html#cfn-dsql-cluster-pointintimesource-target",
+          "Type": "AWS::DSQL::Cluster.PointInTimeTarget"
+        }
+      }
+    },
+    "AWS::DSQL::Cluster.PointInTimeTarget": {
+      "Properties": {
+        "Timespec": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-cluster-pointintimetarget.html#cfn-dsql-cluster-pointintimetarget-timespec",
+          "Type": "AWS::DSQL::Cluster.Timespec"
+        },
+        "Timestamp": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-cluster-pointintimetarget.html#cfn-dsql-cluster-pointintimetarget-timestamp"
+        }
+      }
+    },
+    "AWS::DSQL::Cluster.Source": {
+      "Properties": {
+        "PointInTime": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-cluster-source.html#cfn-dsql-cluster-source-pointintime",
+          "Type": "AWS::DSQL::Cluster.PointInTimeSource"
+        }
+      }
+    },
+    "AWS::DSQL::Cluster.Timespec": {
+      "Properties": {
+        "Nanoseconds": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-cluster-timespec.html#cfn-dsql-cluster-timespec-nanoseconds"
+        },
+        "Seconds": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-cluster-timespec.html#cfn-dsql-cluster-timespec-seconds"
+        }
+      }
+    },
+    "AWS::DSQL::Stream.KinesisTargetDefinition": {
+      "Properties": {
+        "RoleArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-stream-kinesistargetdefinition.html#cfn-dsql-stream-kinesistargetdefinition-rolearn"
+        },
+        "StreamArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-stream-kinesistargetdefinition.html#cfn-dsql-stream-kinesistargetdefinition-streamarn"
+        }
+      }
+    },
+    "AWS::DSQL::Stream.TargetDefinition": {
+      "Properties": {
+        "Kinesis": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-dsql-stream-targetdefinition.html#cfn-dsql-stream-targetdefinition-kinesis",
+          "Type": "AWS::DSQL::Stream.KinesisTargetDefinition"
+        }
+      }
+    },
     "AWS::DataBrew::Dataset.CsvOptions": {
       "Properties": {
         "Delimiter": {
@@ -43486,6 +44122,9 @@
         },
         "ProjectIdentifier": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-policygrant-projectpolicygrantprincipal.html#cfn-datazone-policygrant-projectpolicygrantprincipal-projectidentifier"
+        },
+        "UserCreatedDesignationId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-policygrant-projectpolicygrantprincipal.html#cfn-datazone-policygrant-projectpolicygrantprincipal-usercreateddesignationid"
         }
       }
     },
@@ -43542,6 +44181,9 @@
         "Member": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-project-projectmembershipassignment.html#cfn-datazone-project-projectmembershipassignment-member",
           "Type": "AWS::DataZone::Project.Member"
+        },
+        "UserCreatedDesignationId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-datazone-project-projectmembershipassignment.html#cfn-datazone-project-projectmembershipassignment-usercreateddesignationid"
         }
       }
     },
@@ -43949,6 +44591,14 @@
         }
       }
     },
+    "AWS::Deadline::Fleet.MultiRegionConfiguration": {
+      "Properties": {
+        "RegionSelection": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-multiregionconfiguration.html#cfn-deadline-fleet-multiregionconfiguration-regionselection",
+          "Type": "AWS::Deadline::Fleet.RegionSelectionConfiguration"
+        }
+      }
+    },
     "AWS::Deadline::Fleet.PersistentVolumeConfiguration": {
       "Properties": {
         "Iops": {
@@ -43965,6 +44615,22 @@
         },
         "ThroughputMiB": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-persistentvolumeconfiguration.html#cfn-deadline-fleet-persistentvolumeconfiguration-throughputmib"
+        }
+      }
+    },
+    "AWS::Deadline::Fleet.RegionConfiguration": {
+      "Properties": {
+        "Region": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-regionconfiguration.html#cfn-deadline-fleet-regionconfiguration-region"
+        }
+      }
+    },
+    "AWS::Deadline::Fleet.RegionSelectionConfiguration": {
+      "Properties": {
+        "Regions": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-regionselectionconfiguration.html#cfn-deadline-fleet-regionselectionconfiguration-regions",
+          "Type": "AWS::Deadline::Fleet.RegionConfiguration"
         }
       }
     },
@@ -43994,6 +44660,10 @@
         "InstanceMarketOptions": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-instancemarketoptions",
           "Type": "AWS::Deadline::Fleet.ServiceManagedEc2InstanceMarketOptions"
+        },
+        "MultiRegionConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-multiregionconfiguration",
+          "Type": "AWS::Deadline::Fleet.MultiRegionConfiguration"
         },
         "PersistentVolumeConfiguration": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-fleet-servicemanagedec2fleetconfiguration.html#cfn-deadline-fleet-servicemanagedec2fleetconfiguration-persistentvolumeconfiguration",
@@ -44084,6 +44754,10 @@
     },
     "AWS::Deadline::Queue.JobAttachmentSettings": {
       "Properties": {
+        "MultiRegionSettings": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-jobattachmentsettings.html#cfn-deadline-queue-jobattachmentsettings-multiregionsettings",
+          "Type": "AWS::Deadline::Queue.MultiRegionJobAttachmentSettings"
+        },
         "RootPrefix": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-jobattachmentsettings.html#cfn-deadline-queue-jobattachmentsettings-rootprefix"
         },
@@ -44107,6 +44781,15 @@
         }
       }
     },
+    "AWS::Deadline::Queue.MultiRegionJobAttachmentSettings": {
+      "Properties": {
+        "Regions": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-multiregionjobattachmentsettings.html#cfn-deadline-queue-multiregionjobattachmentsettings-regions",
+          "Type": "AWS::Deadline::Queue.RegionalJobAttachmentSetting"
+        }
+      }
+    },
     "AWS::Deadline::Queue.PosixUser": {
       "Properties": {
         "Group": {
@@ -44121,6 +44804,19 @@
       "Properties": {
         "RenderingTaskBuffer": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-prioritybalancedschedulingconfiguration.html#cfn-deadline-queue-prioritybalancedschedulingconfiguration-renderingtaskbuffer"
+        }
+      }
+    },
+    "AWS::Deadline::Queue.RegionalJobAttachmentSetting": {
+      "Properties": {
+        "Region": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-regionaljobattachmentsetting.html#cfn-deadline-queue-regionaljobattachmentsetting-region"
+        },
+        "RootPrefix": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-regionaljobattachmentsetting.html#cfn-deadline-queue-regionaljobattachmentsetting-rootprefix"
+        },
+        "S3BucketName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-deadline-queue-regionaljobattachmentsetting.html#cfn-deadline-queue-regionaljobattachmentsetting-s3bucketname"
         }
       }
     },
@@ -47649,28 +48345,14 @@
         "SnapshotId": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-ebs.html#cfn-ec2-instance-ebs-snapshotid"
         },
+        "Throughput": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-ebs.html#cfn-ec2-instance-ebs-throughput"
+        },
         "VolumeSize": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-ebs.html#cfn-ec2-instance-ebs-volumesize"
         },
         "VolumeType": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-ebs.html#cfn-ec2-instance-ebs-volumetype"
-        }
-      }
-    },
-    "AWS::EC2::Instance.ElasticGpuSpecification": {
-      "Properties": {
-        "Type": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-elasticgpuspecification.html#cfn-ec2-instance-elasticgpuspecification-type"
-        }
-      }
-    },
-    "AWS::EC2::Instance.ElasticInferenceAccelerator": {
-      "Properties": {
-        "Count": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-elasticinferenceaccelerator.html#cfn-ec2-instance-elasticinferenceaccelerator-count"
-        },
-        "Type": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-instance-elasticinferenceaccelerator.html#cfn-ec2-instance-elasticinferenceaccelerator-type"
         }
       }
     },
@@ -50604,12 +51286,20 @@
     },
     "AWS::EC2::VPCEncryptionControl.ResourceExclusions": {
       "Properties": {
+        "ApiGatewayV2": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-apigatewayv2",
+          "Type": "AWS::EC2::VPCEncryptionControl.VpcEncryptionControlExclusion"
+        },
         "EgressOnlyInternetGateway": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-egressonlyinternetgateway",
           "Type": "AWS::EC2::VPCEncryptionControl.VpcEncryptionControlExclusion"
         },
         "ElasticFileSystem": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-elasticfilesystem",
+          "Type": "AWS::EC2::VPCEncryptionControl.VpcEncryptionControlExclusion"
+        },
+        "GlobalAccelerator": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-vpcencryptioncontrol-resourceexclusions.html#cfn-ec2-vpcencryptioncontrol-resourceexclusions-globalaccelerator",
           "Type": "AWS::EC2::VPCEncryptionControl.VpcEncryptionControlExclusion"
         },
         "InternetGateway": {
@@ -51132,6 +51822,31 @@
         },
         "KmsKeyArn": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-verifiedaccesstrustprovider-ssespecification.html#cfn-ec2-verifiedaccesstrustprovider-ssespecification-kmskeyarn"
+        }
+      }
+    },
+    "AWS::EC2::Volume.MultiAvailabilityZoneConfiguration": {
+      "Properties": {
+        "ConfigurationType": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-volume-multiavailabilityzoneconfiguration.html#cfn-ec2-volume-multiavailabilityzoneconfiguration-configurationtype"
+        },
+        "ForceDetachStandby": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-volume-multiavailabilityzoneconfiguration.html#cfn-ec2-volume-multiavailabilityzoneconfiguration-forcedetachstandby"
+        },
+        "StandbyAvailabilityZones": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-volume-multiavailabilityzoneconfiguration.html#cfn-ec2-volume-multiavailabilityzoneconfiguration-standbyavailabilityzones",
+          "Type": "AWS::EC2::Volume.StandbyAvailabilityZone"
+        }
+      }
+    },
+    "AWS::EC2::Volume.StandbyAvailabilityZone": {
+      "Properties": {
+        "AvailabilityZone": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-volume-standbyavailabilityzone.html#cfn-ec2-volume-standbyavailabilityzone-availabilityzone"
+        },
+        "AvailabilityZoneId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-volume-standbyavailabilityzone.html#cfn-ec2-volume-standbyavailabilityzone-availabilityzoneid"
         }
       }
     },
@@ -59086,19 +59801,19 @@
           "Type": "AWS::Elasticsearch::Domain.ColdStorageOptions"
         },
         "DedicatedMasterCount": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticseachclusterconfig-dedicatedmastercount"
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticsearchclusterconfig-dedicatedmastercount"
         },
         "DedicatedMasterEnabled": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticseachclusterconfig-dedicatedmasterenabled"
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticsearchclusterconfig-dedicatedmasterenabled"
         },
         "DedicatedMasterType": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticseachclusterconfig-dedicatedmastertype"
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticsearchclusterconfig-dedicatedmastertype"
         },
         "InstanceCount": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticseachclusterconfig-instancecount"
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticsearchclusterconfig-instancecount"
         },
         "InstanceType": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticseachclusterconfig-instnacetype"
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticsearchclusterconfig-instancetype"
         },
         "WarmCount": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticsearchclusterconfig-warmcount"
@@ -59114,7 +59829,7 @@
           "Type": "AWS::Elasticsearch::Domain.ZoneAwarenessConfig"
         },
         "ZoneAwarenessEnabled": {
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticseachclusterconfig-zoneawarenessenabled"
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-elasticsearch-domain-elasticsearchclusterconfig.html#cfn-elasticsearch-domain-elasticsearchclusterconfig-zoneawarenessenabled"
         }
       }
     },
@@ -67538,6 +68253,34 @@
         }
       }
     },
+    "AWS::IAM::OIDCProvider.ContextProvider": {
+      "Properties": {
+        "KeyDefinitionList": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-oidcprovider-contextprovider.html#cfn-iam-oidcprovider-contextprovider-keydefinitionlist",
+          "Type": "AWS::IAM::OIDCProvider.ContextProviderKeyDefinition"
+        },
+        "SubjectSourceKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-oidcprovider-contextprovider.html#cfn-iam-oidcprovider-contextprovider-subjectsourcekey"
+        },
+        "SubjectTypeSourceKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-oidcprovider-contextprovider.html#cfn-iam-oidcprovider-contextprovider-subjecttypesourcekey"
+        },
+        "SubjectTypeValue": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-oidcprovider-contextprovider.html#cfn-iam-oidcprovider-contextprovider-subjecttypevalue"
+        }
+      }
+    },
+    "AWS::IAM::OIDCProvider.ContextProviderKeyDefinition": {
+      "Properties": {
+        "SourceKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-oidcprovider-contextproviderkeydefinition.html#cfn-iam-oidcprovider-contextproviderkeydefinition-sourcekey"
+        },
+        "TargetKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-oidcprovider-contextproviderkeydefinition.html#cfn-iam-oidcprovider-contextproviderkeydefinition-targetkey"
+        }
+      }
+    },
     "AWS::IAM::Role.Policy": {
       "Properties": {
         "PolicyDocument": {
@@ -67545,6 +68288,34 @@
         },
         "PolicyName": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-role-policy.html#cfn-iam-role-policy-policyname"
+        }
+      }
+    },
+    "AWS::IAM::SAMLProvider.ContextProvider": {
+      "Properties": {
+        "KeyDefinitionList": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-samlprovider-contextprovider.html#cfn-iam-samlprovider-contextprovider-keydefinitionlist",
+          "Type": "AWS::IAM::SAMLProvider.ContextProviderKeyDefinition"
+        },
+        "SubjectSourceKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-samlprovider-contextprovider.html#cfn-iam-samlprovider-contextprovider-subjectsourcekey"
+        },
+        "SubjectTypeSourceKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-samlprovider-contextprovider.html#cfn-iam-samlprovider-contextprovider-subjecttypesourcekey"
+        },
+        "SubjectTypeValue": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-samlprovider-contextprovider.html#cfn-iam-samlprovider-contextprovider-subjecttypevalue"
+        }
+      }
+    },
+    "AWS::IAM::SAMLProvider.ContextProviderKeyDefinition": {
+      "Properties": {
+        "SourceKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-samlprovider-contextproviderkeydefinition.html#cfn-iam-samlprovider-contextproviderkeydefinition-sourcekey"
+        },
+        "TargetKey": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-samlprovider-contextproviderkeydefinition.html#cfn-iam-samlprovider-contextproviderkeydefinition-targetkey"
         }
       }
     },
@@ -67560,6 +68331,9 @@
     },
     "AWS::IAM::User.LoginProfile": {
       "Properties": {
+        "MaxSigninSessionDuration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html#cfn-iam-user-loginprofile-maxsigninsessionduration"
+        },
         "Password": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-iam-user-loginprofile.html#cfn-iam-user-loginprofile-password"
         },
@@ -69012,11 +69786,50 @@
         }
       }
     },
+    "AWS::InspectorV2::CodeSecurityIntegration.CodeSecurityIntegrationVpcConfiguration": {
+      "Properties": {
+        "codeConnectionsHostArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration.html#cfn-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration-codeconnectionshostarn"
+        },
+        "securityGroups": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration.html#cfn-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration-securitygroups"
+        },
+        "subnetIds": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration.html#cfn-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration-subnetids"
+        },
+        "tlsCertificate": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration.html#cfn-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration-tlscertificate"
+        },
+        "vpcEndpointId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration.html#cfn-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration-vpcendpointid"
+        },
+        "vpcId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration.html#cfn-inspectorv2-codesecurityintegration-codesecurityintegrationvpcconfiguration-vpcid"
+        }
+      }
+    },
     "AWS::InspectorV2::CodeSecurityIntegration.CreateDetails": {
       "Properties": {
+        "githubEnterprise": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-createdetails.html#cfn-inspectorv2-codesecurityintegration-createdetails-githubenterprise",
+          "Type": "AWS::InspectorV2::CodeSecurityIntegration.CreateGitHubEnterpriseIntegrationDetail"
+        },
         "gitlabSelfManaged": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-createdetails.html#cfn-inspectorv2-codesecurityintegration-createdetails-gitlabselfmanaged",
           "Type": "AWS::InspectorV2::CodeSecurityIntegration.CreateGitLabSelfManagedIntegrationDetail"
+        }
+      }
+    },
+    "AWS::InspectorV2::CodeSecurityIntegration.CreateGitHubEnterpriseIntegrationDetail": {
+      "Properties": {
+        "instanceUrl": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-creategithubenterpriseintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-creategithubenterpriseintegrationdetail-instanceurl"
+        },
+        "vpcConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-creategithubenterpriseintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-creategithubenterpriseintegrationdetail-vpcconfiguration",
+          "Type": "AWS::InspectorV2::CodeSecurityIntegration.CodeSecurityIntegrationVpcConfiguration"
         }
       }
     },
@@ -69027,6 +69840,17 @@
         },
         "instanceUrl": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail-instanceurl"
+        },
+        "vpcConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-creategitlabselfmanagedintegrationdetail-vpcconfiguration",
+          "Type": "AWS::InspectorV2::CodeSecurityIntegration.CodeSecurityIntegrationVpcConfiguration"
+        }
+      }
+    },
+    "AWS::InspectorV2::CodeSecurityIntegration.GitHubEnterpriseServerAppRegistrationDetail": {
+      "Properties": {
+        "manifestCode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-githubenterpriseserverappregistrationdetail.html#cfn-inspectorv2-codesecurityintegration-githubenterpriseserverappregistrationdetail-manifestcode"
         }
       }
     },
@@ -69036,9 +69860,38 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updatedetails.html#cfn-inspectorv2-codesecurityintegration-updatedetails-github",
           "Type": "AWS::InspectorV2::CodeSecurityIntegration.UpdateGitHubIntegrationDetail"
         },
+        "githubEnterpriseServer": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updatedetails.html#cfn-inspectorv2-codesecurityintegration-updatedetails-githubenterpriseserver",
+          "Type": "AWS::InspectorV2::CodeSecurityIntegration.UpdateGitHubEnterpriseServerIntegrationDetail"
+        },
         "gitlabSelfManaged": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updatedetails.html#cfn-inspectorv2-codesecurityintegration-updatedetails-gitlabselfmanaged",
           "Type": "AWS::InspectorV2::CodeSecurityIntegration.UpdateGitLabSelfManagedIntegrationDetail"
+        }
+      }
+    },
+    "AWS::InspectorV2::CodeSecurityIntegration.UpdateGitHubEnterpriseServerAppInstallationDetail": {
+      "Properties": {
+        "code": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubenterpriseserverappinstallationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubenterpriseserverappinstallationdetail-code"
+        },
+        "installationId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubenterpriseserverappinstallationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubenterpriseserverappinstallationdetail-installationid"
+        },
+        "stateToken": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubenterpriseserverappinstallationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubenterpriseserverappinstallationdetail-statetoken"
+        }
+      }
+    },
+    "AWS::InspectorV2::CodeSecurityIntegration.UpdateGitHubEnterpriseServerIntegrationDetail": {
+      "Properties": {
+        "appInstallation": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubenterpriseserverintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubenterpriseserverintegrationdetail-appinstallation",
+          "Type": "AWS::InspectorV2::CodeSecurityIntegration.UpdateGitHubEnterpriseServerAppInstallationDetail"
+        },
+        "appRegistration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubenterpriseserverintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubenterpriseserverintegrationdetail-appregistration",
+          "Type": "AWS::InspectorV2::CodeSecurityIntegration.GitHubEnterpriseServerAppRegistrationDetail"
         }
       }
     },
@@ -69049,6 +69902,9 @@
         },
         "installationId": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubintegrationdetail-installationid"
+        },
+        "stateToken": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategithubintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategithubintegrationdetail-statetoken"
         }
       }
     },
@@ -69056,6 +69912,9 @@
       "Properties": {
         "authCode": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail-authcode"
+        },
+        "stateToken": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail.html#cfn-inspectorv2-codesecurityintegration-updategitlabselfmanagedintegrationdetail-statetoken"
         }
       }
     },
@@ -69480,9 +70339,21 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-name",
           "Type": "AWS::InspectorV2::Filter.StringFilter"
         },
+        "PurlQualifier": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-purlqualifier",
+          "Type": "AWS::InspectorV2::Filter.PurlQualifierFilter"
+        },
         "Release": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-release",
           "Type": "AWS::InspectorV2::Filter.StringFilter"
+        },
+        "RuntimeReachability": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-runtimereachability",
+          "Type": "AWS::InspectorV2::Filter.RuntimeReachabilityFilter"
+        },
+        "RuntimeReachabilityReason": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-runtimereachabilityreason",
+          "Type": "AWS::InspectorV2::Filter.RuntimeReachabilityReasonFilter"
         },
         "SourceLambdaLayerArn": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-packagefilter.html#cfn-inspectorv2-filter-packagefilter-sourcelambdalayerarn",
@@ -69505,6 +70376,39 @@
         },
         "EndInclusive": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-portrangefilter.html#cfn-inspectorv2-filter-portrangefilter-endinclusive"
+        }
+      }
+    },
+    "AWS::InspectorV2::Filter.PurlQualifierFilter": {
+      "Properties": {
+        "Comparison": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-purlqualifierfilter.html#cfn-inspectorv2-filter-purlqualifierfilter-comparison"
+        },
+        "Key": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-purlqualifierfilter.html#cfn-inspectorv2-filter-purlqualifierfilter-key"
+        },
+        "Value": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-purlqualifierfilter.html#cfn-inspectorv2-filter-purlqualifierfilter-value"
+        }
+      }
+    },
+    "AWS::InspectorV2::Filter.RuntimeReachabilityFilter": {
+      "Properties": {
+        "Comparison": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-runtimereachabilityfilter.html#cfn-inspectorv2-filter-runtimereachabilityfilter-comparison"
+        },
+        "Value": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-runtimereachabilityfilter.html#cfn-inspectorv2-filter-runtimereachabilityfilter-value"
+        }
+      }
+    },
+    "AWS::InspectorV2::Filter.RuntimeReachabilityReasonFilter": {
+      "Properties": {
+        "Comparison": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-runtimereachabilityreasonfilter.html#cfn-inspectorv2-filter-runtimereachabilityreasonfilter-comparison"
+        },
+        "Value": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-inspectorv2-filter-runtimereachabilityreasonfilter.html#cfn-inspectorv2-filter-runtimereachabilityreasonfilter-value"
         }
       }
     },
@@ -76803,24 +77707,12 @@
         }
       }
     },
-    "AWS::LakeFormation::DataLakeSettings.Admins": {
-      "Properties": {}
-    },
-    "AWS::LakeFormation::DataLakeSettings.CreateDatabaseDefaultPermissions": {
-      "Properties": {}
-    },
-    "AWS::LakeFormation::DataLakeSettings.CreateTableDefaultPermissions": {
-      "Properties": {}
-    },
     "AWS::LakeFormation::DataLakeSettings.DataLakePrincipal": {
       "Properties": {
         "DataLakePrincipalIdentifier": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-lakeformation-datalakesettings-datalakeprincipal.html#cfn-lakeformation-datalakesettings-datalakeprincipal-datalakeprincipalidentifier"
         }
       }
-    },
-    "AWS::LakeFormation::DataLakeSettings.ExternalDataFilteringAllowList": {
-      "Properties": {}
     },
     "AWS::LakeFormation::DataLakeSettings.PrincipalPermissions": {
       "Properties": {
@@ -76833,9 +77725,6 @@
           "Type": "AWS::LakeFormation::DataLakeSettings.DataLakePrincipal"
         }
       }
-    },
-    "AWS::LakeFormation::DataLakeSettings.ReadOnlyAdmins": {
-      "Properties": {}
     },
     "AWS::LakeFormation::Permissions.ColumnWildcard": {
       "Properties": {
@@ -85224,6 +86113,24 @@
       "Properties": {
         "RecoveryLatencyMode": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediaconnect-routeroutput-fabricconfiguration.html#cfn-mediaconnect-routeroutput-fabricconfiguration-recoverylatencymode"
+        },
+        "SwitchingConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediaconnect-routeroutput-fabricconfiguration.html#cfn-mediaconnect-routeroutput-fabricconfiguration-switchingconfiguration",
+          "Type": "AWS::MediaConnect::RouterOutput.FabricSwitchingConfiguration"
+        },
+        "SwitchingMode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediaconnect-routeroutput-fabricconfiguration.html#cfn-mediaconnect-routeroutput-fabricconfiguration-switchingmode"
+        }
+      }
+    },
+    "AWS::MediaConnect::RouterOutput.FabricSwitchingConfiguration": {
+      "Properties": {
+        "Immediate": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediaconnect-routeroutput-fabricswitchingconfiguration.html#cfn-mediaconnect-routeroutput-fabricswitchingconfiguration-immediate"
+        },
+        "KeyFrame": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediaconnect-routeroutput-fabricswitchingconfiguration.html#cfn-mediaconnect-routeroutput-fabricswitchingconfiguration-keyframe",
+          "Type": "AWS::MediaConnect::RouterOutput.KeyFrameFabricSwitchingConfiguration"
         }
       }
     },
@@ -85246,6 +86153,13 @@
         "SecretsManager": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediaconnect-routeroutput-flowtransitencryptionkeyconfiguration.html#cfn-mediaconnect-routeroutput-flowtransitencryptionkeyconfiguration-secretsmanager",
           "Type": "AWS::MediaConnect::RouterOutput.SecretsManagerEncryptionKeyConfiguration"
+        }
+      }
+    },
+    "AWS::MediaConnect::RouterOutput.KeyFrameFabricSwitchingConfiguration": {
+      "Properties": {
+        "KeyFrameWaitMilliseconds": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mediaconnect-routeroutput-keyframefabricswitchingconfiguration.html#cfn-mediaconnect-routeroutput-keyframefabricswitchingconfiguration-keyframewaitmilliseconds"
         }
       }
     },
@@ -85831,11 +86745,45 @@
         "EmbeddingFrequency": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingcustomprofile.html#cfn-medialive-channel-abwatermarkingcustomprofile-embeddingfrequency"
         },
+        "FrequencyMode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingcustomprofile.html#cfn-medialive-channel-abwatermarkingcustomprofile-frequencymode"
+        },
+        "InitialOffset": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingcustomprofile.html#cfn-medialive-channel-abwatermarkingcustomprofile-initialoffset"
+        },
         "SceneCut": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingcustomprofile.html#cfn-medialive-channel-abwatermarkingcustomprofile-scenecut"
         },
         "TargetPsnr": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingcustomprofile.html#cfn-medialive-channel-abwatermarkingcustomprofile-targetpsnr"
+        }
+      }
+    },
+    "AWS::MediaLive::Channel.AbWatermarkingVmaskProfile": {
+      "Properties": {
+        "EmbeddingFrequency": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-embeddingfrequency"
+        },
+        "FrequencyMode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-frequencymode"
+        },
+        "InitialOffset": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-initialoffset"
+        },
+        "Preset": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-preset"
+        },
+        "PsnrHf": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-psnrhf"
+        },
+        "PsnrLf": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-psnrlf"
+        },
+        "SceneCut": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-scenecut"
+        },
+        "Strength": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-abwatermarkingvmaskprofile.html#cfn-medialive-channel-abwatermarkingvmaskprofile-strength"
         }
       }
     },
@@ -86664,6 +87612,10 @@
         "TeletextSourceSettings": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-captionselectorsettings.html#cfn-medialive-channel-captionselectorsettings-teletextsourcesettings",
           "Type": "AWS::MediaLive::Channel.TeletextSourceSettings"
+        },
+        "WebvttSourceSettings": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-captionselectorsettings.html#cfn-medialive-channel-captionselectorsettings-webvttsourcesettings",
+          "Type": "AWS::MediaLive::Channel.WebvttSourceSettings"
         }
       }
     },
@@ -86782,6 +87734,10 @@
         "Profile": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-cmafingestmediapackagev2abwatermarkerirdetosettings.html#cfn-medialive-channel-cmafingestmediapackagev2abwatermarkerirdetosettings-profile"
         },
+        "VmaskProfile": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-cmafingestmediapackagev2abwatermarkerirdetosettings.html#cfn-medialive-channel-cmafingestmediapackagev2abwatermarkerirdetosettings-vmaskprofile",
+          "Type": "AWS::MediaLive::Channel.AbWatermarkingVmaskProfile"
+        },
         "WatermarkIdLength": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-cmafingestmediapackagev2abwatermarkerirdetosettings.html#cfn-medialive-channel-cmafingestmediapackagev2abwatermarkerirdetosettings-watermarkidlength"
         }
@@ -86830,6 +87786,9 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-disabledlockingsettings.html#cfn-medialive-channel-disabledlockingsettings-customepoch"
         }
       }
+    },
+    "AWS::MediaLive::Channel.DolbyVision84Settings": {
+      "Properties": {}
     },
     "AWS::MediaLive::Channel.DvbNitSettings": {
       "Properties": {
@@ -86987,6 +87946,12 @@
     },
     "AWS::MediaLive::Channel.EmbeddedDestinationSettings": {
       "Properties": {
+        "CaptionServiceChannel": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-embeddeddestinationsettings.html#cfn-medialive-channel-embeddeddestinationsettings-captionservicechannel"
+        },
+        "EmbeddedMode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-embeddeddestinationsettings.html#cfn-medialive-channel-embeddeddestinationsettings-embeddedmode"
+        },
         "Position": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-embeddeddestinationsettings.html#cfn-medialive-channel-embeddeddestinationsettings-position",
           "Type": "AWS::MediaLive::Channel.EmbeddedCaptionPositionSettings"
@@ -87440,6 +88405,10 @@
         "DolbyVision81Settings": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-h265colorspacesettings.html#cfn-medialive-channel-h265colorspacesettings-dolbyvision81settings",
           "Type": "AWS::MediaLive::Channel.EmptyConfigurationSettings"
+        },
+        "DolbyVision84Settings": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-h265colorspacesettings.html#cfn-medialive-channel-h265colorspacesettings-dolbyvision84settings",
+          "Type": "AWS::MediaLive::Channel.DolbyVision84Settings"
         },
         "Hdr10Settings": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-h265colorspacesettings.html#cfn-medialive-channel-h265colorspacesettings-hdr10settings",
@@ -88044,6 +89013,19 @@
         }
       }
     },
+    "AWS::MediaLive::Channel.JpegXsInputSpecification": {
+      "Properties": {
+        "Codec": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-jpegxsinputspecification.html#cfn-medialive-channel-jpegxsinputspecification-codec"
+        },
+        "MaximumBitrate": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-jpegxsinputspecification.html#cfn-medialive-channel-jpegxsinputspecification-maximumbitrate"
+        },
+        "Resolution": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-jpegxsinputspecification.html#cfn-medialive-channel-jpegxsinputspecification-resolution"
+        }
+      }
+    },
     "AWS::MediaLive::Channel.KeyProviderSettings": {
       "Properties": {
         "StaticKeySettings": {
@@ -88463,9 +89445,25 @@
         "MotionGraphicsInsertion": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-motiongraphicsconfiguration.html#cfn-medialive-channel-motiongraphicsconfiguration-motiongraphicsinsertion"
         },
+        "MotionGraphicsOverlays": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-motiongraphicsconfiguration.html#cfn-medialive-channel-motiongraphicsconfiguration-motiongraphicsoverlays",
+          "Type": "AWS::MediaLive::Channel.MotionGraphicsOverlay"
+        },
         "MotionGraphicsSettings": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-motiongraphicsconfiguration.html#cfn-medialive-channel-motiongraphicsconfiguration-motiongraphicssettings",
           "Type": "AWS::MediaLive::Channel.MotionGraphicsSettings"
+        }
+      }
+    },
+    "AWS::MediaLive::Channel.MotionGraphicsOverlay": {
+      "Properties": {
+        "Name": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-motiongraphicsoverlay.html#cfn-medialive-channel-motiongraphicsoverlay-name"
+        },
+        "VideoDescriptionNames": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-motiongraphicsoverlay.html#cfn-medialive-channel-motiongraphicsoverlay-videodescriptionnames"
         }
       }
     },
@@ -89486,6 +90484,16 @@
         }
       }
     },
+    "AWS::MediaLive::Channel.WebvttSourceSettings": {
+      "Properties": {
+        "GroupId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-webvttsourcesettings.html#cfn-medialive-channel-webvttsourcesettings-groupid"
+        },
+        "Name": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-channel-webvttsourcesettings.html#cfn-medialive-channel-webvttsourcesettings-name"
+        }
+      }
+    },
     "AWS::MediaLive::ChannelPlacementGroup.Tags": {
       "Properties": {
         "Key": {
@@ -89646,6 +90654,12 @@
     },
     "AWS::MediaLive::Input.MulticastSource": {
       "Properties": {
+        "SecondarySourceIp": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-input-multicastsource.html#cfn-medialive-input-multicastsource-secondarysourceip"
+        },
+        "SecondaryUrl": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-input-multicastsource.html#cfn-medialive-input-multicastsource-secondaryurl"
+        },
         "SourceIp": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-medialive-input-multicastsource.html#cfn-medialive-input-multicastsource-sourceip"
         },
@@ -94243,6 +95257,189 @@
         }
       }
     },
+    "AWS::ObservabilityAdmin::Connector.AwsManaged": {
+      "Properties": {
+        "RetentionDays": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-awsmanaged.html#cfn-observabilityadmin-connector-awsmanaged-retentiondays"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureConnectorConfiguration": {
+      "Properties": {
+        "ClientIdentifier": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureconnectorconfiguration.html#cfn-observabilityadmin-connector-azureconnectorconfiguration-clientidentifier"
+        },
+        "TenantIdentifier": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureconnectorconfiguration.html#cfn-observabilityadmin-connector-azureconnectorconfiguration-tenantidentifier"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureEventHubConfiguration": {
+      "Properties": {
+        "PartitionCount": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureeventhubconfiguration.html#cfn-observabilityadmin-connector-azureeventhubconfiguration-partitioncount"
+        },
+        "Tier": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureeventhubconfiguration.html#cfn-observabilityadmin-connector-azureeventhubconfiguration-tier"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureFlowLogStorageAccountScope": {
+      "Properties": {
+        "Region": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureflowlogstorageaccountscope.html#cfn-observabilityadmin-connector-azureflowlogstorageaccountscope-region"
+        },
+        "StorageAccountIds": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureflowlogstorageaccountscope.html#cfn-observabilityadmin-connector-azureflowlogstorageaccountscope-storageaccountids"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureFlowLogsInfrastructure": {
+      "Properties": {
+        "AwsManaged": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureflowlogsinfrastructure.html#cfn-observabilityadmin-connector-azureflowlogsinfrastructure-awsmanaged",
+          "Type": "AWS::ObservabilityAdmin::Connector.AwsManaged"
+        },
+        "CustomerManaged": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureflowlogsinfrastructure.html#cfn-observabilityadmin-connector-azureflowlogsinfrastructure-customermanaged",
+          "Type": "AWS::ObservabilityAdmin::Connector.CustomerManaged"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureInfrastructure": {
+      "Properties": {
+        "EventHubs": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureinfrastructure.html#cfn-observabilityadmin-connector-azureinfrastructure-eventhubs",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureEventHubConfiguration"
+        },
+        "FlowLogs": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureinfrastructure.html#cfn-observabilityadmin-connector-azureinfrastructure-flowlogs",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureFlowLogsInfrastructure"
+        },
+        "SubscriptionId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureinfrastructure.html#cfn-observabilityadmin-connector-azureinfrastructure-subscriptionid"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureResourceIdScope": {
+      "Properties": {
+        "Region": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureresourceidscope.html#cfn-observabilityadmin-connector-azureresourceidscope-region"
+        },
+        "ResourceIds": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azureresourceidscope.html#cfn-observabilityadmin-connector-azureresourceidscope-resourceids"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureScope": {
+      "Properties": {
+        "Regions": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azurescope.html#cfn-observabilityadmin-connector-azurescope-regions"
+        },
+        "ResourceTypes": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azurescope.html#cfn-observabilityadmin-connector-azurescope-resourcetypes"
+        },
+        "Resources": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azurescope.html#cfn-observabilityadmin-connector-azurescope-resources",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureResourceIdScope"
+        },
+        "Subscriptions": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azurescope.html#cfn-observabilityadmin-connector-azurescope-subscriptions",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureSubscriptionScope"
+        },
+        "TagFilters": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azurescope.html#cfn-observabilityadmin-connector-azurescope-tagfilters",
+          "Type": "AWS::ObservabilityAdmin::Connector.TagFilter"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureScopeItem": {
+      "Properties": {
+        "Scope": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azurescopeitem.html#cfn-observabilityadmin-connector-azurescopeitem-scope",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureScope"
+        },
+        "TelemetryTypes": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azurescopeitem.html#cfn-observabilityadmin-connector-azurescopeitem-telemetrytypes"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.AzureSubscriptionScope": {
+      "Properties": {
+        "All": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azuresubscriptionscope.html#cfn-observabilityadmin-connector-azuresubscriptionscope-all"
+        },
+        "Ids": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-azuresubscriptionscope.html#cfn-observabilityadmin-connector-azuresubscriptionscope-ids"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.ConnectorConfiguration": {
+      "Properties": {
+        "Azure": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-connectorconfiguration.html#cfn-observabilityadmin-connector-connectorconfiguration-azure",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureConnectorConfiguration"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.CustomerManaged": {
+      "Properties": {
+        "StorageAccounts": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-customermanaged.html#cfn-observabilityadmin-connector-customermanaged-storageaccounts",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureFlowLogStorageAccountScope"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.TagFilter": {
+      "Properties": {
+        "Key": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-tagfilter.html#cfn-observabilityadmin-connector-tagfilter-key"
+        },
+        "Values": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-tagfilter.html#cfn-observabilityadmin-connector-tagfilter-values"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.TelemetryManifest": {
+      "Properties": {
+        "Infrastructure": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-telemetrymanifest.html#cfn-observabilityadmin-connector-telemetrymanifest-infrastructure",
+          "Type": "AWS::ObservabilityAdmin::Connector.TelemetryManifestInfrastructure"
+        },
+        "Source": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-telemetrymanifest.html#cfn-observabilityadmin-connector-telemetrymanifest-source",
+          "Type": "AWS::ObservabilityAdmin::Connector.TelemetryManifestSource"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.TelemetryManifestInfrastructure": {
+      "Properties": {
+        "Azure": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-telemetrymanifestinfrastructure.html#cfn-observabilityadmin-connector-telemetrymanifestinfrastructure-azure",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureInfrastructure"
+        }
+      }
+    },
+    "AWS::ObservabilityAdmin::Connector.TelemetryManifestSource": {
+      "Properties": {
+        "Azure": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-connector-telemetrymanifestsource.html#cfn-observabilityadmin-connector-telemetrymanifestsource-azure",
+          "Type": "AWS::ObservabilityAdmin::Connector.AzureScopeItem"
+        }
+      }
+    },
     "AWS::ObservabilityAdmin::OrganizationCentralizationRule.CentralizationRule": {
       "Properties": {
         "Destination": {
@@ -94297,6 +95494,9 @@
         "BackupConfiguration": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration-backupconfiguration",
           "Type": "AWS::ObservabilityAdmin::OrganizationCentralizationRule.LogsBackupConfiguration"
+        },
+        "LogGroupDeletionProtection": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration-loggroupdeletionprotection"
         },
         "LogGroupNameConfiguration": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration.html#cfn-observabilityadmin-organizationcentralizationrule-destinationlogsconfiguration-loggroupnameconfiguration",
@@ -97263,6 +98463,33 @@
         }
       }
     },
+    "AWS::PCS::Cluster.JobSubmitPlugin": {
+      "Properties": {
+        "Name": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-jobsubmitplugin.html#cfn-pcs-cluster-jobsubmitplugin-name"
+        },
+        "ScriptSource": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-jobsubmitplugin.html#cfn-pcs-cluster-jobsubmitplugin-scriptsource",
+          "Type": "AWS::PCS::Cluster.JobSubmitScriptSource"
+        },
+        "Type": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-jobsubmitplugin.html#cfn-pcs-cluster-jobsubmitplugin-type"
+        }
+      }
+    },
+    "AWS::PCS::Cluster.JobSubmitScriptSource": {
+      "Properties": {
+        "Checksum": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-jobsubmitscriptsource.html#cfn-pcs-cluster-jobsubmitscriptsource-checksum"
+        },
+        "S3VersionId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-jobsubmitscriptsource.html#cfn-pcs-cluster-jobsubmitscriptsource-s3versionid"
+        },
+        "ScriptLocation": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-jobsubmitscriptsource.html#cfn-pcs-cluster-jobsubmitscriptsource-scriptlocation"
+        }
+      }
+    },
     "AWS::PCS::Cluster.JwtAuth": {
       "Properties": {
         "JwtKey": {
@@ -97320,6 +98547,11 @@
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-slurmconfiguration.html#cfn-pcs-cluster-slurmconfiguration-cgroupcustomsettings",
           "Type": "AWS::PCS::Cluster.CgroupCustomSetting"
+        },
+        "JobSubmitPlugins": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-slurmconfiguration.html#cfn-pcs-cluster-slurmconfiguration-jobsubmitplugins",
+          "Type": "AWS::PCS::Cluster.JobSubmitPlugin"
         },
         "JwtAuth": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-cluster-slurmconfiguration.html#cfn-pcs-cluster-slurmconfiguration-jwtauth",
@@ -97381,6 +98613,24 @@
         }
       }
     },
+    "AWS::PCS::ComputeNodeGroup.DeepHealthCheckOnStart": {
+      "Properties": {
+        "Profile": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-deephealthcheckonstart.html#cfn-pcs-computenodegroup-deephealthcheckonstart-profile"
+        },
+        "RepairAction": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-deephealthcheckonstart.html#cfn-pcs-computenodegroup-deephealthcheckonstart-repairaction"
+        }
+      }
+    },
+    "AWS::PCS::ComputeNodeGroup.DeepHealthChecks": {
+      "Properties": {
+        "OnStart": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-deephealthchecks.html#cfn-pcs-computenodegroup-deephealthchecks-onstart",
+          "Type": "AWS::PCS::ComputeNodeGroup.DeepHealthCheckOnStart"
+        }
+      }
+    },
     "AWS::PCS::ComputeNodeGroup.ErrorInfo": {
       "Properties": {
         "Code": {
@@ -97391,10 +98641,32 @@
         }
       }
     },
+    "AWS::PCS::ComputeNodeGroup.HealthMonitoring": {
+      "Properties": {
+        "Mode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-healthmonitoring.html#cfn-pcs-computenodegroup-healthmonitoring-mode"
+        },
+        "RepairAction": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-healthmonitoring.html#cfn-pcs-computenodegroup-healthmonitoring-repairaction"
+        }
+      }
+    },
     "AWS::PCS::ComputeNodeGroup.InstanceConfig": {
       "Properties": {
         "InstanceType": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-instanceconfig.html#cfn-pcs-computenodegroup-instanceconfig-instancetype"
+        }
+      }
+    },
+    "AWS::PCS::ComputeNodeGroup.InstanceHealthChecks": {
+      "Properties": {
+        "DeepHealthChecks": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-instancehealthchecks.html#cfn-pcs-computenodegroup-instancehealthchecks-deephealthchecks",
+          "Type": "AWS::PCS::ComputeNodeGroup.DeepHealthChecks"
+        },
+        "HealthMonitoring": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-pcs-computenodegroup-instancehealthchecks.html#cfn-pcs-computenodegroup-instancehealthchecks-healthmonitoring",
+          "Type": "AWS::PCS::ComputeNodeGroup.HealthMonitoring"
         }
       }
     },
@@ -123021,6 +124293,16 @@
         }
       }
     },
+    "AWS::QuickSight::Flow.FlowTag": {
+      "Properties": {
+        "Key": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-flow-flowtag.html#cfn-quicksight-flow-flowtag-key"
+        },
+        "Value": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-flow-flowtag.html#cfn-quicksight-flow-flowtag-value"
+        }
+      }
+    },
     "AWS::QuickSight::Flow.Permission": {
       "Properties": {
         "Actions": {
@@ -133872,6 +135154,22 @@
         }
       }
     },
+    "AWS::RDS::Integration.IntegrationStatistics": {
+      "Properties": {
+        "ReplicationLagMilliseconds": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-integration-integrationstatistics.html#cfn-rds-integration-integrationstatistics-replicationlagmilliseconds"
+        },
+        "TablesDropped": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-integration-integrationstatistics.html#cfn-rds-integration-integrationstatistics-tablesdropped"
+        },
+        "TablesErrored": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-integration-integrationstatistics.html#cfn-rds-integration-integrationstatistics-tableserrored"
+        },
+        "TablesReplicating": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-integration-integrationstatistics.html#cfn-rds-integration-integrationstatistics-tablesreplicating"
+        }
+      }
+    },
     "AWS::RDS::OptionGroup.OptionConfiguration": {
       "Properties": {
         "DBSecurityGroupMemberships": {
@@ -136328,6 +137626,19 @@
         }
       }
     },
+    "AWS::Route53Resolver::FirewallRuleGroup.AutoAllowlistConfig": {
+      "Properties": {
+        "AutoAllowlistFirewallDomainListId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-firewallrulegroup-autoallowlistconfig.html#cfn-route53resolver-firewallrulegroup-autoallowlistconfig-autoallowlistfirewalldomainlistid"
+        },
+        "ImportFromFirewallDomainListId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-firewallrulegroup-autoallowlistconfig.html#cfn-route53resolver-firewallrulegroup-autoallowlistconfig-importfromfirewalldomainlistid"
+        },
+        "InitialDataTimeframeHours": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-firewallrulegroup-autoallowlistconfig.html#cfn-route53resolver-firewallrulegroup-autoallowlistconfig-initialdatatimeframehours"
+        }
+      }
+    },
     "AWS::Route53Resolver::FirewallRuleGroup.FirewallAdvancedContentCategoryConfig": {
       "Properties": {
         "Category": {
@@ -136391,6 +137702,10 @@
     },
     "AWS::Route53Resolver::FirewallRuleGroup.FirewallRuleType": {
       "Properties": {
+        "AutoAllowlist": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-firewallrulegroup-firewallruletype.html#cfn-route53resolver-firewallrulegroup-firewallruletype-autoallowlist",
+          "Type": "AWS::Route53Resolver::FirewallRuleGroup.AutoAllowlistConfig"
+        },
         "FirewallAdvancedContentCategory": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-firewallrulegroup-firewallruletype.html#cfn-route53resolver-firewallrulegroup-firewallruletype-firewalladvancedcontentcategory",
           "Type": "AWS::Route53Resolver::FirewallRuleGroup.FirewallAdvancedContentCategoryConfig"
@@ -149643,6 +150958,12 @@
         "MasterSecretKmsKeyArn": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-mastersecretkmskeyarn"
         },
+        "PermissionsBoundaryArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-permissionsboundaryarn"
+        },
+        "RoleArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-rolearn"
+        },
         "RotationLambdaName": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html#cfn-secretsmanager-rotationschedule-hostedrotationlambda-rotationlambdaname"
         },
@@ -160316,6 +161637,10 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-acmpca-certificateauthority.html#cfn-acmpca-certificateauthority-revocationconfiguration",
           "Type": "AWS::ACMPCA::CertificateAuthority.RevocationConfiguration"
         },
+        "ServiceAffiliation": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-acmpca-certificateauthority.html#cfn-acmpca-certificateauthority-serviceaffiliation",
+          "Type": "AWS::ACMPCA::CertificateAuthority.ServiceAffiliation"
+        },
         "SigningAlgorithm": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-acmpca-certificateauthority.html#cfn-acmpca-certificateauthority-signingalgorithm"
         },
@@ -165703,6 +167028,113 @@
         }
       }
     },
+    "AWS::BackupExternal::Appliance": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliance.html",
+      "Properties": {
+        "ApplianceIamRoleArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliance.html#cfn-backupexternal-appliance-applianceiamrolearn"
+        },
+        "ApplianceName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliance.html#cfn-backupexternal-appliance-appliancename"
+        },
+        "EnvironmentType": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliance.html#cfn-backupexternal-appliance-environmenttype"
+        },
+        "NetworkConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliance.html#cfn-backupexternal-appliance-networkconfiguration",
+          "Type": "AWS::BackupExternal::Appliance.NetworkConfiguration"
+        },
+        "NodeFaultTolerance": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliance.html#cfn-backupexternal-appliance-nodefaulttolerance"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliance.html#cfn-backupexternal-appliance-tags",
+          "Type": "Tag"
+        }
+      }
+    },
+    "AWS::BackupExternal::ApplianceNode": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliancenode.html",
+      "Properties": {
+        "ApplianceArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliancenode.html#cfn-backupexternal-appliancenode-appliancearn"
+        },
+        "InstanceId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliancenode.html#cfn-backupexternal-appliancenode-instanceid"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-appliancenode.html#cfn-backupexternal-appliancenode-tags",
+          "Type": "Tag"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceProvider": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html",
+      "Properties": {
+        "ApplianceArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-appliancearn"
+        },
+        "AutoDeleteNotFoundTargetsAfterDays": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-autodeletenotfoundtargetsafterdays"
+        },
+        "Name": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-name"
+        },
+        "ProviderConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-providerconfiguration",
+          "Type": "AWS::BackupExternal::ResourceProvider.ResourceProviderConfiguration"
+        },
+        "ProviderType": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-providertype"
+        },
+        "SecretConfigurationArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-secretconfigurationarn"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-tags",
+          "Type": "Tag"
+        },
+        "TargetConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-targetconfiguration",
+          "Type": "AWS::BackupExternal::ResourceProvider.ResourceTargetConfigurations"
+        },
+        "TargetTagKeysToSync": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-targettagkeystosync"
+        },
+        "TargetTagsOnCreate": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourceprovider.html#cfn-backupexternal-resourceprovider-targettagsoncreate",
+          "Type": "Tag"
+        }
+      }
+    },
+    "AWS::BackupExternal::ResourceTarget": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourcetarget.html",
+      "Properties": {
+        "Arn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourcetarget.html#cfn-backupexternal-resourcetarget-arn"
+        },
+        "Name": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourcetarget.html#cfn-backupexternal-resourcetarget-name"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourcetarget.html#cfn-backupexternal-resourcetarget-tags",
+          "Type": "Tag"
+        },
+        "TargetConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourcetarget.html#cfn-backupexternal-resourcetarget-targetconfiguration",
+          "Type": "AWS::BackupExternal::ResourceTarget.ResourceTargetConfiguration"
+        },
+        "TargetConfigurationSource": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupexternal-resourcetarget.html#cfn-backupexternal-resourcetarget-targetconfigurationsource"
+        }
+      }
+    },
     "AWS::BackupGateway::Gateway": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-backupgateway-gateway.html",
       "Properties": {
@@ -167096,6 +168528,9 @@
         "WafConfiguration": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-gateway.html#cfn-bedrockagentcore-gateway-wafconfiguration",
           "Type": "AWS::BedrockAgentCore::Gateway.WafConfiguration"
+        },
+        "WorkloadIdentityTemplateArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-gateway.html#cfn-bedrockagentcore-gateway-workloadidentitytemplatearn"
         }
       }
     },
@@ -167507,6 +168942,11 @@
         "Name": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-policyengine.html#cfn-bedrockagentcore-policyengine-name"
         },
+        "PolicyInformationProviderConfiguration": {
+          "Container": "Map",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-policyengine.html#cfn-bedrockagentcore-policyengine-policyinformationproviderconfiguration",
+          "Type": "AWS::BedrockAgentCore::PolicyEngine.PolicyInformationProviderConfiguration"
+        },
         "Tags": {
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-policyengine.html#cfn-bedrockagentcore-policyengine-tags",
@@ -167558,6 +168998,11 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-capacityproviderconfiguration",
           "Type": "AWS::BedrockAgentCore::Runtime.CapacityProviderConfiguration"
         },
+        "CpuConfigurations": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-cpuconfigurations",
+          "Type": "AWS::BedrockAgentCore::Runtime.CpuConfiguration"
+        },
         "Description": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-description"
         },
@@ -167603,6 +169048,9 @@
         "Tags": {
           "Container": "Map",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-tags"
+        },
+        "WorkloadIdentityTemplateArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-bedrockagentcore-runtime.html#cfn-bedrockagentcore-runtime-workloadidentitytemplatearn"
         }
       }
     },
@@ -169953,6 +171401,17 @@
         }
       }
     },
+    "AWS::CloudFormation::TypePolicy": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudformation-typepolicy.html",
+      "Properties": {
+        "PolicyDocument": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudformation-typepolicy.html#cfn-cloudformation-typepolicy-policydocument"
+        },
+        "TypeArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudformation-typepolicy.html#cfn-cloudformation-typepolicy-typearn"
+        }
+      }
+    },
     "AWS::CloudFormation::WaitCondition": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waitcondition.html",
       "Properties": {
@@ -171130,6 +172589,9 @@
     "AWS::CloudWatch::OTelEnrichment": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-otelenrichment.html",
       "Properties": {
+        "EnableTagEnrichment": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-otelenrichment.html#cfn-cloudwatch-otelenrichment-enabletagenrichment"
+        },
         "ExcludeFilters": {
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cloudwatch-otelenrichment.html#cfn-cloudwatch-otelenrichment-excludefilters",
@@ -171572,6 +173034,9 @@
         },
         "HostArn": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codeconnections-connection.html#cfn-codeconnections-connection-hostarn"
+        },
+        "ProviderEndpoint": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codeconnections-connection.html#cfn-codeconnections-connection-providerendpoint"
         },
         "ProviderType": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codeconnections-connection.html#cfn-codeconnections-connection-providertype"
@@ -172222,6 +173687,10 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-accountrecoverysetting",
           "Type": "AWS::Cognito::UserPool.AccountRecoverySetting"
         },
+        "AcrConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-acrconfiguration",
+          "Type": "AWS::Cognito::UserPool.AcrConfiguration"
+        },
         "AdminCreateUserConfig": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpool.html#cfn-cognito-userpool-admincreateuserconfig",
           "Type": "AWS::Cognito::UserPool.AdminCreateUserConfig"
@@ -172397,6 +173866,9 @@
         "PreventUserExistenceErrors": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolclient.html#cfn-cognito-userpoolclient-preventuserexistenceerrors"
         },
+        "PublishSecretsInAWSSecretsManager": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolclient.html#cfn-cognito-userpoolclient-publishsecretsinawssecretsmanager"
+        },
         "ReadAttributes": {
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolclient.html#cfn-cognito-userpoolclient-readattributes"
@@ -172485,6 +173957,10 @@
     "AWS::Cognito::UserPoolIdentityProvider": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolidentityprovider.html",
       "Properties": {
+        "AcrMapping": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolidentityprovider.html#cfn-cognito-userpoolidentityprovider-acrmapping",
+          "Type": "AWS::Cognito::UserPoolIdentityProvider.AcrMapping"
+        },
         "AttributeMapping": {
           "Container": "Map",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-cognito-userpoolidentityprovider.html#cfn-cognito-userpoolidentityprovider-attributemapping"
@@ -174513,6 +175989,36 @@
         }
       }
     },
+    "AWS::ConnectCampaignsV2::InstanceIntegration": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceintegration.html",
+      "Properties": {
+        "ConnectInstanceId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceintegration.html#cfn-connectcampaignsv2-instanceintegration-connectinstanceid"
+        },
+        "IntegrationArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceintegration.html#cfn-connectcampaignsv2-instanceintegration-integrationarn"
+        },
+        "IntegrationType": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceintegration.html#cfn-connectcampaignsv2-instanceintegration-integrationtype"
+        },
+        "ObjectTypeNames": {
+          "Container": "Map",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceintegration.html#cfn-connectcampaignsv2-instanceintegration-objecttypenames"
+        }
+      }
+    },
+    "AWS::ConnectCampaignsV2::InstanceOnboarding": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceonboarding.html",
+      "Properties": {
+        "ConnectInstanceId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceonboarding.html#cfn-connectcampaignsv2-instanceonboarding-connectinstanceid"
+        },
+        "EncryptionConfig": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-connectcampaignsv2-instanceonboarding.html#cfn-connectcampaignsv2-instanceonboarding-encryptionconfig",
+          "Type": "AWS::ConnectCampaignsV2::InstanceOnboarding.EncryptionConfig"
+        }
+      }
+    },
     "AWS::ControlCatalog::CommonControl": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-controlcatalog-commoncontrol.html",
       "Properties": {}
@@ -175598,6 +177104,9 @@
         "PostLaunchEnabled": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-drs-launchconfigurationtemplate.html#cfn-drs-launchconfigurationtemplate-postlaunchenabled"
         },
+        "RecoveryMode": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-drs-launchconfigurationtemplate.html#cfn-drs-launchconfigurationtemplate-recoverymode"
+        },
         "Tags": {
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-drs-launchconfigurationtemplate.html#cfn-drs-launchconfigurationtemplate-tags",
@@ -175747,10 +177256,40 @@
         "PolicyDocument": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-cluster.html#cfn-dsql-cluster-policydocument"
         },
+        "RecoveryPeriodInDays": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-cluster.html#cfn-dsql-cluster-recoveryperiodindays"
+        },
+        "Source": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-cluster.html#cfn-dsql-cluster-source",
+          "Type": "AWS::DSQL::Cluster.Source"
+        },
         "Tags": {
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-cluster.html#cfn-dsql-cluster-tags",
           "Type": "Tag"
+        }
+      }
+    },
+    "AWS::DSQL::Stream": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-stream.html",
+      "Properties": {
+        "ClusterIdentifier": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-stream.html#cfn-dsql-stream-clusteridentifier"
+        },
+        "Format": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-stream.html#cfn-dsql-stream-format"
+        },
+        "Ordering": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-stream.html#cfn-dsql-stream-ordering"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-stream.html#cfn-dsql-stream-tags",
+          "Type": "Tag"
+        },
+        "TargetDefinition": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dsql-stream.html#cfn-dsql-stream-targetdefinition",
+          "Type": "AWS::DSQL::Stream.TargetDefinition"
         }
       }
     },
@@ -176967,6 +178506,9 @@
         },
         "ProjectIdentifier": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-datazone-projectmembership.html#cfn-datazone-projectmembership-projectidentifier"
+        },
+        "UserCreatedDesignationId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-datazone-projectmembership.html#cfn-datazone-projectmembership-usercreateddesignationid"
         }
       }
     },
@@ -178206,6 +179748,17 @@
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-docdbelastic-clustersnapshot.html#cfn-docdbelastic-clustersnapshot-tags",
           "Type": "Tag"
+        }
+      }
+    },
+    "AWS::DynamoDB::Backup": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dynamodb-backup.html",
+      "Properties": {
+        "BackupName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dynamodb-backup.html#cfn-dynamodb-backup-backupname"
+        },
+        "TableName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-dynamodb-backup.html#cfn-dynamodb-backup-tablename"
         }
       }
     },
@@ -179506,6 +181059,9 @@
         "AvailabilityZone": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-availabilityzone"
         },
+        "AvailabilityZoneId": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-availabilityzoneid"
+        },
         "BlockDeviceMappings": {
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-blockdevicemappings",
@@ -179524,16 +181080,6 @@
         },
         "EbsOptimized": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-ebsoptimized"
-        },
-        "ElasticGpuSpecifications": {
-          "Container": "List",
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-elasticgpuspecifications",
-          "Type": "AWS::EC2::Instance.ElasticGpuSpecification"
-        },
-        "ElasticInferenceAccelerators": {
-          "Container": "List",
-          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-elasticinferenceaccelerators",
-          "Type": "AWS::EC2::Instance.ElasticInferenceAccelerator"
         },
         "EnclaveOptions": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-instance.html#cfn-ec2-instance-enclaveoptions",
@@ -181421,11 +182967,17 @@
     "AWS::EC2::VPCEncryptionControl": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html",
       "Properties": {
+        "ApiGatewayV2ExclusionInput": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-apigatewayv2exclusioninput"
+        },
         "EgressOnlyInternetGatewayExclusionInput": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-egressonlyinternetgatewayexclusioninput"
         },
         "ElasticFileSystemExclusionInput": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-elasticfilesystemexclusioninput"
+        },
+        "GlobalAcceleratorExclusionInput": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-globalacceleratorexclusioninput"
         },
         "InternetGatewayExclusionInput": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-vpcencryptioncontrol.html#cfn-ec2-vpcencryptioncontrol-internetgatewayexclusioninput"
@@ -181943,6 +183495,10 @@
         "MultiAttachEnabled": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-multiattachenabled"
         },
+        "MultiAvailabilityZoneConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-multiavailabilityzoneconfiguration",
+          "Type": "AWS::EC2::Volume.MultiAvailabilityZoneConfiguration"
+        },
         "OutpostArn": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-outpostarn"
         },
@@ -181962,6 +183518,9 @@
         },
         "Throughput": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-throughput"
+        },
+        "TrimOnAttach": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-trimonattach"
         },
         "VolumeInitializationRate": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ec2-volume.html#cfn-ec2-volume-volumeinitializationrate"
@@ -188929,6 +190488,13 @@
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-oidcprovider.html#cfn-iam-oidcprovider-clientidlist"
         },
+        "ContextProvider": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-oidcprovider.html#cfn-iam-oidcprovider-contextprovider",
+          "Type": "AWS::IAM::OIDCProvider.ContextProvider"
+        },
+        "IdentityCenterInstanceArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-oidcprovider.html#cfn-iam-oidcprovider-identitycenterinstancearn"
+        },
         "Tags": {
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-oidcprovider.html#cfn-iam-oidcprovider-tags",
@@ -189025,6 +190591,13 @@
         },
         "AssertionEncryptionMode": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-samlprovider.html#cfn-iam-samlprovider-assertionencryptionmode"
+        },
+        "ContextProvider": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-samlprovider.html#cfn-iam-samlprovider-contextprovider",
+          "Type": "AWS::IAM::SAMLProvider.ContextProvider"
+        },
+        "IdentityCenterInstanceArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-samlprovider.html#cfn-iam-samlprovider-identitycenterinstancearn"
         },
         "Name": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-iam-samlprovider.html#cfn-iam-samlprovider-name"
@@ -193276,8 +194849,9 @@
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html",
       "Properties": {
         "Admins": {
+          "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-admins",
-          "Type": "AWS::LakeFormation::DataLakeSettings.Admins"
+          "Type": "AWS::LakeFormation::DataLakeSettings.DataLakePrincipal"
         },
         "AllowExternalDataFiltering": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-allowexternaldatafiltering"
@@ -193290,26 +194864,31 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-authorizedsessiontagvaluelist"
         },
         "CreateDatabaseDefaultPermissions": {
+          "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-createdatabasedefaultpermissions",
-          "Type": "AWS::LakeFormation::DataLakeSettings.CreateDatabaseDefaultPermissions"
+          "Type": "AWS::LakeFormation::DataLakeSettings.PrincipalPermissions"
         },
         "CreateTableDefaultPermissions": {
+          "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-createtabledefaultpermissions",
-          "Type": "AWS::LakeFormation::DataLakeSettings.CreateTableDefaultPermissions"
+          "Type": "AWS::LakeFormation::DataLakeSettings.PrincipalPermissions"
         },
         "ExternalDataFilteringAllowList": {
+          "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-externaldatafilteringallowlist",
-          "Type": "AWS::LakeFormation::DataLakeSettings.ExternalDataFilteringAllowList"
+          "Type": "AWS::LakeFormation::DataLakeSettings.DataLakePrincipal"
         },
         "MutationType": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-mutationtype"
         },
         "Parameters": {
+          "Container": "Map",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-parameters"
         },
         "ReadOnlyAdmins": {
+          "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lakeformation-datalakesettings.html#cfn-lakeformation-datalakesettings-readonlyadmins",
-          "Type": "AWS::LakeFormation::DataLakeSettings.ReadOnlyAdmins"
+          "Type": "AWS::LakeFormation::DataLakeSettings.DataLakePrincipal"
         },
         "TrustedResourceOwners": {
           "Container": "List",
@@ -193755,6 +195334,22 @@
         "VpcConfig": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lambda-function.html#cfn-lambda-function-vpcconfig",
           "Type": "AWS::Lambda::Function.VpcConfig"
+        }
+      }
+    },
+    "AWS::Lambda::Layer": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lambda-layer.html",
+      "Properties": {
+        "Description": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lambda-layer.html#cfn-lambda-layer-description"
+        },
+        "LayerName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lambda-layer.html#cfn-lambda-layer-layername"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-lambda-layer.html#cfn-lambda-layer-tags",
+          "Type": "Tag"
         }
       }
     },
@@ -197227,6 +198822,10 @@
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-medialive-channel.html#cfn-medialive-channel-inputspecification",
           "Type": "AWS::MediaLive::Channel.InputSpecification"
         },
+        "JpegXsInputSpecification": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-medialive-channel.html#cfn-medialive-channel-jpegxsinputspecification",
+          "Type": "AWS::MediaLive::Channel.JpegXsInputSpecification"
+        },
         "LinkedChannelSettings": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-medialive-channel.html#cfn-medialive-channel-linkedchannelsettings",
           "Type": "AWS::MediaLive::Channel.LinkedChannelSettings"
@@ -200446,6 +202045,30 @@
         }
       }
     },
+    "AWS::ObservabilityAdmin::Connector": {
+      "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-observabilityadmin-connector.html",
+      "Properties": {
+        "ConnectorConfiguration": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-observabilityadmin-connector.html#cfn-observabilityadmin-connector-connectorconfiguration",
+          "Type": "AWS::ObservabilityAdmin::Connector.ConnectorConfiguration"
+        },
+        "Name": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-observabilityadmin-connector.html#cfn-observabilityadmin-connector-name"
+        },
+        "RoleArn": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-observabilityadmin-connector.html#cfn-observabilityadmin-connector-rolearn"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-observabilityadmin-connector.html#cfn-observabilityadmin-connector-tags",
+          "Type": "Tag"
+        },
+        "TelemetryManifest": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-observabilityadmin-connector.html#cfn-observabilityadmin-connector-telemetrymanifest",
+          "Type": "AWS::ObservabilityAdmin::Connector.TelemetryManifest"
+        }
+      }
+    },
     "AWS::ObservabilityAdmin::DatasetIntegration": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-observabilityadmin-datasetintegration.html",
       "Properties": {
@@ -202035,6 +203658,10 @@
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pcs-computenodegroup.html#cfn-pcs-computenodegroup-instanceconfigs",
           "Type": "AWS::PCS::ComputeNodeGroup.InstanceConfig"
+        },
+        "InstanceHealthChecks": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pcs-computenodegroup.html#cfn-pcs-computenodegroup-instancehealthchecks",
+          "Type": "AWS::PCS::ComputeNodeGroup.InstanceHealthChecks"
         },
         "LaunchTemplateMode": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pcs-computenodegroup.html#cfn-pcs-computenodegroup-launchtemplatemode"
@@ -204212,6 +205839,11 @@
           "Container": "List",
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html#cfn-quicksight-flow-permissions",
           "Type": "AWS::QuickSight::Flow.Permission"
+        },
+        "Tags": {
+          "Container": "List",
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html#cfn-quicksight-flow-tags",
+          "Type": "AWS::QuickSight::Flow.FlowTag"
         }
       }
     },
@@ -205710,6 +207342,9 @@
         },
         "DataFilter": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-integration.html#cfn-rds-integration-datafilter"
+        },
+        "DataRules": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-integration.html#cfn-rds-integration-datarules"
         },
         "Description": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-integration.html#cfn-rds-integration-description"
@@ -207402,6 +209037,9 @@
     "AWS::RolesAnywhere::CRL": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html",
       "Properties": {
+        "AliasName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html#cfn-rolesanywhere-crl-aliasname"
+        },
         "CrlData": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html#cfn-rolesanywhere-crl-crldata"
         },
@@ -207426,6 +209064,9 @@
       "Properties": {
         "AcceptRoleSessionName": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-profile.html#cfn-rolesanywhere-profile-acceptrolesessionname"
+        },
+        "AliasName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-profile.html#cfn-rolesanywhere-profile-aliasname"
         },
         "AttributeMappings": {
           "Container": "List",
@@ -207469,6 +209110,9 @@
     "AWS::RolesAnywhere::TrustAnchor": {
       "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html",
       "Properties": {
+        "AliasName": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html#cfn-rolesanywhere-trustanchor-aliasname"
+        },
         "CrlDpRevocationEnabled": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html#cfn-rolesanywhere-trustanchor-crldprevocationenabled"
         },
@@ -213671,6 +215315,9 @@
         "NetworkScanning": {
           "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html#cfn-securityhub-hubv2-networkscanning",
           "Type": "AWS::SecurityHub::HubV2.NetworkScanning"
+        },
+        "SecurityHubPlan": {
+          "Docs": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html#cfn-securityhub-hubv2-securityhubplan"
         },
         "Tags": {
           "Container": "Map",
